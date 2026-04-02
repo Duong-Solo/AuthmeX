@@ -1,0 +1,26 @@
+# Database Configuration for AuthMeZ
+
+database:
+  type: sqlite
+  name: mydatabase.sqlite
+
+mysql:
+  host: localhost
+  port: 3306
+  username: myuser
+  password: mypassword
+  database: mydatabase
+
+# YAML Support
+features:
+  yaml_support: true
+
+# Security Settings
+security:
+  encryption_key: XXXXXXXXXXXXXXXXXX
+  hash_algorithm: bcrypt
+
+# Message Settings
+messages:
+  welcome_message: "Welcome to AuthMeZ!"
+  error_message: "An error has occurred. Please try again later."

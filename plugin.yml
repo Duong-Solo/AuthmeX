@@ -1,0 +1,7 @@
+name: AuthMeZ
+version: 1.0.0
+commands:
+  - register
+  - login
+  - logout
+  - authmez
